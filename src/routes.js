@@ -18,6 +18,8 @@ import React from 'react'
 // Dashboard
 const Dashboard = React.lazy(() => import('./views/dashboard/Dashboard'))
 
+
+
 // Components
 const Accordion = React.lazy(() => import('./views/components/accordion/Accordion'))
 const Alerts = React.lazy(() => import('./views/components/alerts/Alerts'))
@@ -58,12 +60,9 @@ const Validation = React.lazy(() => import('./views/forms/validation/Validation'
 
 const Charts = React.lazy(() => import('./views/charts/Charts'))
 
-// Icons
-const CoreUIIcons = React.lazy(() => import('./views/icons/coreui-icons/CoreUIIcons'))
-const Flags = React.lazy(() => import('./views/icons/flags/Flags'))
-const Brands = React.lazy(() => import('./views/icons/brands/Brands'))
 
-const Widgets = React.lazy(() => import('./views/widgets/Widgets'))
+
+
 
 /**
  * Array of route configuration objects
@@ -122,11 +121,8 @@ export const routes = [
   { path: '/forms/floating-labels', name: 'Floating Labels', element: FloatingLabels },
   { path: '/forms/layout', name: 'Layout', element: Layout },
   { path: '/forms/validation', name: 'Validation', element: Validation },
-  { path: '/icons', exact: true, name: 'Icons', element: CoreUIIcons },
-  { path: '/icons/coreui-icons', name: 'CoreUI Icons', element: CoreUIIcons },
-  { path: '/icons/flags', name: 'Flags', element: Flags },
-  { path: '/icons/brands', name: 'Brands', element: Brands },
-  { path: '/widgets', name: 'Widgets', element: Widgets },
+
+
 ]
 
 export default routes
