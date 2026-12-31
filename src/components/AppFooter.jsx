@@ -6,14 +6,14 @@ const AppFooter = () => {
     <CFooter className="px-4">
       <div>
         <a href="https://coreui.io" target="_blank" rel="noopener noreferrer">
-          CoreUI
+         Pharma UI
         </a>
-        <span className="ms-1">&copy; 2026 creativeLabs.</span>
+        <span className="ms-1">&copy; 2027 PharmaCare.</span>
       </div>
       <div className="ms-auto">
         <span className="me-1">Powered by</span>
         <a href="https://coreui.io/react" target="_blank" rel="noopener noreferrer">
-          CoreUI React Admin &amp; Dashboard Template
+          Junaid
         </a>
       </div>
     </CFooter>
