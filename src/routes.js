@@ -21,6 +21,14 @@ const Dashboard = React.lazy(() => import('./views/dashboard/Dashboard'))
 
 
 // Components
+
+// code bu junaid 
+const ModulePage = React.lazy(() => import('./views/pharmacy/ModulePage'))
+const CrudList = React.lazy(() => import('./views/pharmacy/CrudList'))
+const CrudForm = React.lazy(() => import('./views/pharmacy/CrudForm'))
+
+// code bu junaid end
+
 const Accordion = React.lazy(() => import('./views/components/accordion/Accordion'))
 const Alerts = React.lazy(() => import('./views/components/alerts/Alerts'))
 const Badges = React.lazy(() => import('./views/components/badge/Badge'))
@@ -84,7 +92,15 @@ const Charts = React.lazy(() => import('./views/charts/Charts'))
 export const routes = [
   { path: '/', exact: true, name: 'Home' },
   { path: '/dashboard', name: 'Dashboard', element: Dashboard },
+  // code bu junaid 
+
+{ path: '/pharmacy', name: 'Components', element: ModulePage, exact: true },
+{ path: '/pharmacy/:module', name: 'medicines', element: CrudList, exact: true },
+{ path: '/pharmacy/:module/add', name: 'Medicines', element: CrudForm, exact: true },
+
+// code bu junaid end
   { path: '/components', name: 'Components', element: Accordion, exact: true },
+
   { path: '/components/accordion', name: 'Accordion', element: Accordion },
   { path: '/components/alerts', name: 'Alerts', element: Alerts },
   { path: '/components/badge', name: 'Badge', element: Badges },
@@ -126,3 +142,6 @@ export const routes = [
 ]
 
 export default routes
+
+
+

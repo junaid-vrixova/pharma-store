@@ -85,82 +85,223 @@ const _nav = [
   },
   {
     component: CNavTitle,
-    name: 'UI Elements',
-  },
-  {
-    component: CNavItem,
     name: 'Store Management',
-    to: '/charts',
-    icon: <CIcon icon={cilChartPie} customClassName="nav-icon" />,
   },
   {
     component: CNavGroup,
-    name: 'Suppliers',
+    name: 'Medicine Management',
+    to: '/charts',
+    icon: <CIcon icon={cilChartPie} customClassName="nav-icon" />,
+    items: [
+      {
+        component: CNavItem,
+        name: 'Medicine List',
+        to: '/pharmacy/medicines',
+      },
+         {
+        component: CNavItem,
+        name: 'Add Medicine',
+        to: '/pharmacy/medicines/add',
+      },
+
+        {
+        component: CNavItem,
+        name: 'Categories ',
+        to: '/pharmacy',
+      },
+        {
+        component: CNavItem,
+        name: 'Manufacturers',
+        to: '/',
+      },
+        {
+        component: CNavItem,
+        name: 'Units',
+        to: '/components/units',
+      },
+    ],
+  },
+  {
+    component: CNavGroup, 
+    name: 'Inventory Management',
     to: '/components',
     icon: <CIcon icon={cilPuzzle} customClassName="nav-icon" />,
     items: [
       {
         component: CNavItem,
-        name: 'Accordion',
-        to: '/components/accordion',
+        name: 'Current Stock',
+        to: '/components/current-stock',
+      },
+         {
+        component: CNavItem,
+        name: 'Batch Management',
+        to: '/components/batch-management',
+      },
+         {
+        component: CNavItem,
+        name: 'Stock Adjustment',
+        to: '/components/stock-adjustment',
+      },
+         {
+        component: CNavItem,
+        name: 'Stock Ledger',
+        to: '/components/stock-ledger',
+      },
+         {
+        component: CNavItem,
+        name: 'Low Stock',
+        to: '/components/low-stock',
       },
       
+         {
+        component: CNavItem,
+        name: 'Expiry Medicines',
+        to: '/components/expiry-medicines',
+      },
+
     ],
   },
   {
     component: CNavGroup,
-    name: 'Purchase',
+    name: 'Purchase Management',
     icon: <CIcon icon={cilNotes} customClassName="nav-icon" />,
     items: [
-      {
-        component: CNavItem,
-        name: (
-          <React.Fragment>
-            {'Autocomplete'}
-            <CIcon icon={cilExternalLink} size="sm" className="ms-2" />
-          </React.Fragment>
-        ),
-        href: 'https://coreui.io/react/docs/forms/autocomplete/',
-        badge: {
-          color: 'danger',
-          text: 'PRO',
-        },
-      },
       
-     
       {
         component: CNavItem,
-        name: 'Validation',
-        to: '/forms/validation',
+        name: 'Create Purchase',
+        to: '/forms/add-purchase',
+      },
+        {
+        component: CNavItem,
+        name: 'Purchase List',
+        to: '/forms/purchase-list',
+      },
+        {
+        component: CNavItem,
+        name: 'Purchase Return',
+        to: '/forms/purchase-return',
       },
     ],
   },
   {
     component: CNavGroup,
-    name: 'Sell',
+    name: 'Sales & Billing',
     icon: <CIcon icon={cilStar} customClassName="nav-icon" />,
     items: [
       {
         component: CNavItem,
-        name: 'CoreUI Free',
-        to: '/icons/coreui-icons',
+        name: 'New Sale / POS Billing',
+        to: '/icons/new-sell',
       },
+            {
+        component: CNavItem,
+        name: 'Sales List',
+        to: '/icons/sales-list',
+      },
+            {
+        component: CNavItem,
+        name: 'sales-return',
+        to: '/icons/hold-bills',
+      },
+ 
+   
+    ],
+  },
+
+  {
+    component: CNavGroup,
+    name: 'Supplier Management',
+    icon: <CIcon icon={cilStar} customClassName="nav-icon" />,
+    items: [
+      {
+        component: CNavItem,
+        name: 'Supplier List',
+        to: '/pharmacy/stores',
+      },
+            {
+        component: CNavItem,
+        name: 'Add Supplier',
+        to: '/pharmacy/stores/add',
+      },
+ 
+   
+    ],
+  },
+
+  {
+    component: CNavGroup,
+    name: 'Accounts & Expenses',
+    icon: <CIcon icon={cilStar} customClassName="nav-icon" />,
+    items: [
+      {
+        component: CNavItem,
+        name: 'Payments',
+        to: '/icons/payents',
+      },
+            {
+        component: CNavItem,
+        name: 'Expenses',
+        to: '/icons/expenses',
+      },
+ 
    
     ],
   },
   {
-    component: CNavItem,
-    name: 'Category',
+    component: CNavGroup,
+    name: 'Reports',
+    icon: <CIcon icon={cilStar} customClassName="nav-icon" />,
+    items: [
+      {
+        component: CNavItem,
+        name: 'Sales Report',
+        to: '/icons/sales-report',
+      },
+            {
+        component: CNavItem,
+        name: 'Profit & Loss',
+        to: '/icons/profit-loss',
+      },
+             {
+        component: CNavItem,
+        name: 'GST Report',
+        to: '/icons/gst-report',
+      },
+    
+    ],
+  },
+
+  {
+    component: CNavGroup,
+    name: 'User Management',
     to: '/widgets',
     icon: <CIcon icon={cilCalculator} customClassName="nav-icon" />,
     badge: {
       color: 'info',
       text: 'NEW',
     },
-  },
 
-  
- 
+     items: [
+      {
+        component: CNavItem,
+        name: 'Users',
+        to: '/',
+      },
+            {
+        component: CNavItem,
+        name: 'Roles',
+        to: '/',
+      },
+      {
+        component: CNavItem,
+        name: 'Permissions',
+        to: '/',
+      },
+    
+    ],
+
+  },
  
 ]
 

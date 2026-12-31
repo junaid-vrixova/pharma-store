@@ -119,7 +119,7 @@ const AppHeader = () => {
                 type="button"
                 className="d-flex justify-content-between align-items-center"
               >
-                CoreUI components overview
+                Pharmacy Store Management Software
                 <CBadge color="secondary" shape="rounded-pill">
                   Open
                 </CBadge>
